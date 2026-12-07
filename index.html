@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué pasa en el cerebro de tu hijo durante una pataleta</title>
+<meta name="claude:search" content="Lección interactiva paso a paso: Qué pasa en el cerebro de tu hijo durante una pataleta. Por qué explicarle en pleno berrinche no funciona, y qué sí ayuda a que vuelva la calma. Diagrama isométrico en SVG con paquetes animados, panel de pasos y línea de tiempo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: curso interactivo calmado y claro, una idea por paso.
+   IDEA: el sistema contado como una pequeña ciudad isométrica.
+   PICTURE: diagrama isométrico en SVG con nodos, flechas y paquetes que viajan.
+   COLOUR and TYPE: papel cálido, tinta casi negra, baldosas verde salvia, acentos coral, ámbar y teal; JetBrains Mono.
+   LAYOUT: índice a la izquierda, lienzo al centro, panel de paso a la derecha. */
+:root{color-scheme:light;--bg:#f4ebe0;--paper:#faf5ee;--card:#fffdf9;--ink:#1f2328;--soft:#6b645b;--line:#e3d8c8;--sage:#cfe3bf;--sageD:#8fbf76;--btn:#d5e9c4;--coral:#e8643c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 "JetBrains Mono",ui-monospace,Menlo,monospace;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Tono serio: grises cálidos, un solo acento, Inter + mono, sin sombras duras */
+html.serio{--bg:#f3f0e9;--paper:#fbfaf7;--card:#fff;--ink:#1c1d21;--soft:#6b6f76;--line:#e4e0d8;--sage:#f0ede6;--sageD:#1c1d21;--btn:#1c1d21;--coral:#e8643c}
+html.serio body{font-family:Inter,system-ui,sans-serif;font-size:14px}
+html.serio .brand mark{background:none;color:var(--coral);padding:0}
+html.serio .nav span,html.serio .ctl button{box-shadow:none;background:var(--card);border:1px solid var(--line)}
+html.serio .nav span{background:var(--ink);color:#fff;border-color:var(--ink)}
+html.serio .chip{border:1px solid var(--line);background:var(--card)!important;font-family:"JetBrains Mono",monospace;font-size:11.5px}
+html.serio .subs button[aria-current=true]{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:none}
+html.serio .subs .done b{background:var(--soft);border-color:var(--soft)}
+html.serio .st[aria-current=true] b{background:var(--coral);color:#fff;border:1px solid var(--coral);box-shadow:none}
+html.serio .st.done b{background:var(--ink);color:#fff;border-color:var(--ink)}
+html.serio #fwd{background:var(--coral);color:#fff;border-color:var(--coral);box-shadow:none}
+html.serio .navb button{border-width:1px}
+html.serio .tag{background:var(--card);border:1px solid var(--line);font-family:"JetBrains Mono",monospace}
+html.serio .box p b{background:none;color:var(--ink);font-weight:700;padding:0}
+html.serio .head h1{font-weight:700;letter-spacing:-.02em}
+html.serio .stat,html.serio .crumb,html.serio .keys,html.serio .ph,html.serio .legend,html.serio .mod small{font-family:"JetBrains Mono",monospace}
+html.serio .stat b{font-family:Inter,sans-serif}
+html.serio .learn .ok i{background:var(--ink);border-color:var(--ink)}
+html.serio .brand rect{fill:var(--coral)}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;align-items:center;gap:14px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--paper)}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:16px}
+.brand mark{background:var(--sage);padding:0 4px;border-radius:3px;color:inherit}
+.nav{display:flex;gap:6px;margin-inline:auto}
+.nav span{padding:6px 14px;border-radius:7px;font-weight:600;background:var(--btn);border:1.5px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.note{font-size:12px;color:var(--soft);border:1px dashed var(--soft);border-radius:6px;padding:3px 8px}
+@media(max-width:800px){.nav{display:none}.note{margin-inline-start:auto}}
+</style>
+<header class="top">
+  <div class="brand"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="13" rx="3" fill="#f0b43c" stroke="#1f2328" stroke-width="2"/><path d="M12 13v5M8 9V7a4 4 0 0 1 8 0v2" fill="none" stroke="#1f2328" stroke-width="2"/></svg><span id="brand"></span></div>
+  <div class="nav"><span>Aprender</span></div>
+  <span class="note" id="note"></span>
+</header>
+
+<style>
+.app{display:grid;grid-template-columns:230px minmax(0,1fr) 290px;gap:12px;padding:12px;align-items:start}
+.side{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 10px;position:sticky;top:12px}
+.side h2{font-size:14px;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center;padding:0 6px}
+.side h2 small{font-weight:500;color:var(--soft);font-size:11px}
+.mod{display:flex;align-items:center;gap:8px;padding:6px;font-size:13px;border-radius:7px}
+.mod i{width:16px;height:12px;border-radius:2px;border:1.5px solid var(--ink);flex:none}
+.mod small{margin-inline-start:auto;color:var(--soft);font-size:11px;white-space:nowrap}
+.mod.off{color:var(--soft)}
+.subs{list-style:none;margin:2px 0 8px 14px;padding:0 0 0 10px;border-left:1.5px solid var(--line)}
+.subs button{width:100%;text-align:left;font-size:12.5px;padding:4px 8px;border-radius:6px;display:flex;gap:7px;align-items:center;min-height:30px}
+.subs button[aria-current=true]{background:var(--btn);border:1.5px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font-weight:600}
+.subs button.done{color:var(--soft)}
+.subs b{width:16px;height:16px;border-radius:50%;border:1.5px solid currentColor;font-size:10px;display:grid;place-items:center;flex:none}
+.subs .done b{background:var(--sageD);border-color:var(--sageD);color:#fff}
+@media(max-width:1180px){.app{grid-template-columns:minmax(0,1fr) 290px}.side{display:none}}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="app">
+  <aside class="side" aria-label="Curso"><h2>Curso <small id="nmods"></small></h2><div id="course"></div></aside>
+
+<style>
+.center{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px 12px;display:flex;flex-direction:column;gap:12px}
+.crumb{font-size:12px;color:var(--soft)}
+.head{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.head h1{margin:0;font-size:clamp(22px,2.6vw,30px);line-height:1.1;font-weight:800;flex:1 1 300px;text-wrap:balance}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.lede{margin:-4px 0 0;color:var(--soft);font-size:12.5px}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stats{display:flex;gap:8px;flex-wrap:wrap;padding:10px 10px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px;min-width:112px;border-left:3px solid var(--line)}
+.stat small{display:block;font-size:10.5px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.stat b{font-size:16px;font-variant-numeric:tabular-nums}
+.stat.hot{border-left-color:var(--coral)}
+.ctl{margin-inline-start:auto;display:flex;gap:6px}
+.ctl button{border:1.5px solid var(--ink);border-radius:8px;background:var(--card);padding:5px 10px;font-size:12.5px;font-weight:600;min-height:36px;box-shadow:2px 2px 0 var(--ink)}
+#scene{display:block;width:100%;height:auto}
+.sc{overflow-x:auto}
+.mcards{display:none}.mbar{display:none}
+.sc{position:relative}.sArrow{display:none;position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;place-items:center;background:rgba(255,255,255,.92);border:1px solid var(--ink);font-size:20px;font-weight:700;z-index:3;box-shadow:0 2px 8px rgba(0,0,0,.18)}.sArrow.l{left:8px}.sArrow.r{right:8px;background:var(--coral);color:#fff;border-color:var(--coral)}.sArrow:disabled{opacity:.3}.sDots{display:none;position:absolute;left:0;right:0;bottom:8px;justify-content:center;gap:5px;z-index:3;pointer-events:none}.sDots i{width:7px;height:7px;border-radius:50%;background:rgba(28,29,33,.22)}.sDots i.on{background:var(--coral);width:18px;border-radius:4px}
+@media(max-width:700px){.keys{display:none}
+.stage{position:sticky;top:0;z-index:6;border-radius:0 0 10px 10px;box-shadow:0 6px 14px -10px rgba(0,0,0,.35)}
+.ctl{display:none!important}.legend{display:none!important}.steps{display:none!important}
+.mbar{display:none!important}
+.sArrow{display:grid}.sDots{display:flex}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:8px;align-items:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -6px 16px -12px rgba(0,0,0,.35)}
+.mbar button{min-width:52px;min-height:48px;border:1px solid var(--ink);border-radius:10px;background:var(--card);font-size:18px;font-weight:700}
+.mbar .nx{background:var(--coral);color:#fff;border-color:var(--coral)}
+.mbar .mid{flex:1;min-width:0;text-align:center;line-height:1.2}
+.mbar .mid small{display:block;font-size:10.5px;color:var(--soft);font-family:"JetBrains Mono",monospace;letter-spacing:.05em}
+.mbar .mid b{display:block;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbar .dots{display:flex;gap:4px;justify-content:center;margin-top:5px}.mbar .dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.mbar .dots i.on{background:var(--coral);width:16px;border-radius:3px}.sc{height:340px;transition:height .35s}#scene{height:100%}.mcards{display:grid;gap:8px;margin:4px 0 6px}.mcard{border:1px solid var(--ink);border-radius:8px;background:var(--card);padding:8px 10px}.mcard h4{margin:0 0 4px;font-size:10.5px;letter-spacing:.06em;color:var(--soft);font-family:"JetBrains Mono",monospace}.mcard div{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:2px 0}.mcard b{text-align:right}.stats{gap:6px;padding:8px 8px 0}.stat{min-width:0;flex:1 1 0;padding:4px 8px}.stat small{font-size:9.5px}.stat b{font-size:13.5px}.ctl{width:100%;margin:0}.ctl button{flex:1;min-height:36px}.center{padding:12px}.center .box{margin-top:2px}.head h1{font-size:23px}.lede{font-size:12px}}
+@media(max-width:800px){.note{display:none}}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:11.5px;color:var(--soft);padding:2px 4px}
+.legend span{display:flex;align-items:center;gap:6px}
+.steps{display:flex;align-items:flex-start;overflow-x:auto;padding:10px 4px 4px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.st{flex:1 0 84px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11.5px;color:var(--soft);position:relative;padding:0 2px;text-align:center;min-height:56px}
+.st::before{content:"";position:absolute;top:13px;left:-50%;right:50%;height:1.5px;background:var(--line);z-index:0}
+.st:first-child::before{display:none}
+.st b{width:27px;height:27px;border-radius:50%;border:1.5px solid var(--soft);background:var(--card);display:grid;place-items:center;font-size:12px;z-index:1}
+.st.done b{border-color:var(--ink);color:var(--ink)}
+.st[aria-current=true]{color:var(--ink);font-weight:700}
+.st[aria-current=true] b{background:var(--btn);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+</style>
+  <main class="center">
+    <div class="crumb" id="crumb"></div>
+    <div class="head"><h1 id="title"></h1><div class="chips" id="chips"></div></div>
+    <p class="lede" id="lede"></p>
+    <div class="stage">
+      <div class="stats" id="stats"><div class="ctl"><button id="replay">↻ Repetir</button><button id="pause">❚❚ Pausa</button></div></div>
+      <div class="sc"><svg id="scene" role="img"></svg><button class="sArrow l" id="sPrev" aria-label="Paso anterior">←</button><button class="sArrow r" id="sNext" aria-label="Paso siguiente">→</button><div class="sDots" id="sDots"></div></div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <nav class="steps" id="steps" aria-label="Pasos de la lección"></nav>
+  </main>
+
+<style>
+.panel{display:flex;flex-direction:column;gap:12px;position:sticky;top:12px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.ph{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--soft);font-weight:600}
+.tag{border:1.5px solid var(--ink);border-radius:999px;padding:1px 9px;background:#f3e7c9;color:var(--ink);font-size:10.5px;text-transform:uppercase;letter-spacing:.04em}
+.box h2{font-size:17px;margin:10px 0 8px;line-height:1.25}
+.box p{margin:0 0 10px;font-size:13px}
+.box p b{background:#f3e7c9;padding:0 3px;border-radius:3px}
+.navb{display:flex;gap:8px;margin-top:14px}
+.navb button{border:1.5px solid var(--ink);border-radius:8px;padding:9px 12px;font-weight:600;font-size:12.5px;min-height:44px}
+#back{color:var(--soft);border-color:var(--line)}
+#back:not(:disabled){color:var(--ink);border-color:var(--ink)}
+#fwd{flex:1;background:var(--btn);box-shadow:2px 2px 0 var(--ink);text-align:left;display:flex;justify-content:space-between;gap:6px}
+#fwd span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.keys{font-size:11px;color:var(--soft);margin-top:8px}
+.keys kbd{border:1px solid var(--line);border-radius:4px;padding:0 4px;background:var(--card);font:inherit}
+.learn{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px;font-size:12.5px}
+.learn li{display:flex;gap:8px;align-items:flex-start}
+.learn i{width:15px;height:15px;border:1.5px solid var(--ink);border-radius:3px;flex:none;margin-top:3px;display:grid;place-items:center;font-style:normal;font-size:10px}
+.learn .ok i{background:var(--sageD);border-color:var(--sageD);color:#fff}
+.learn .ok{color:var(--soft)}
+@media(max-width:860px){.panel{position:static}}
+</style>
+  <aside class="panel">
+    <div class="box" aria-live="polite">
+      <div class="ph"><span id="pn"></span><span class="tag" id="pkind"></span></div>
+      <h2 id="pt"></h2><div id="pb"></div><div class="mcards" id="mcards"></div>
+      <div class="navb"><button id="back" disabled>← Atrás</button><button id="fwd"><span id="fwdT"></span>→</button></div>
+      <div class="keys"><kbd>←</kbd> <kbd>→</kbd> paso · <kbd>R</kbd> repetir · <kbd>Espacio</kbd> pausa</div>
+    </div>
+    <div class="box"><div class="ph">APRENDERÁS</div><ul class="learn" id="learn"></ul></div>
+  </aside>
+</div>
+
+<nav class="mbar" aria-label="Navegación de pasos"><button id="mPrev" aria-label="Paso anterior">←</button><div class="mid"><small id="mN"></small><b id="mT"></b><div class="dots" id="mDots"></div></div><button id="mRe" aria-label="Repetir animación">↻</button><button id="mNext" class="nx" aria-label="Paso siguiente">→</button></nav>
+<script>
+/* ======================= LECCIÓN (solo edita este bloque) ======================= */
+const LESSON={
+ tone:'ilustrado',
+ accent:'#4a7fb0',
+ brand:['Mente','Abierta'],
+ note:'Ejemplo de contenido · revisar con Cami',
+ mark:'ejemplo para Mente Abierta',
+ course:[{name:'01. Emociones grandes',color:'#4a7fb0',active:true},{name:'02. Nombrar lo que siento',color:'#f0b43c'},{name:'03. Límites con calma',color:'#e5533d'},{name:'04. El juego como herramienta',color:'#8fbf76'}],
+ crumb:'01. Emociones grandes  /  Lección 1 de 1',
+ title:'Qué pasa en el cerebro de tu hijo durante una pataleta',
+ lede:'Por qué explicarle en pleno berrinche no funciona, y qué sí ayuda a que vuelva la calma.',
+ chips:[['◷ 6 min','#f3e7c9'],['♥ Para papás de niños de 3 a 8','#fde3d8'],['☰ 8 pasos','#e3dcf2']],
+ view:[1000,645],
+ stats:[{label:'Intensidad',vals:['3/10','9/10','9/10','8/10','6/10','3/10','2/10','—']},{label:'El freno',vals:['activo','tambalea','fuera de línea','fuera de línea','volviendo','activo','activo','más fuerte']},{label:'El adulto',vals:['—','—','—','presta calma','nombra','acompaña','repara','practica']}],
+ legend:[['alarm','alarma'],['calm','calma del adulto'],['word','palabras']],
+ nodes:[
+  {id:'mama',type:'person',x:140,y:330,label:'Mamá',icon:'user',shirt:'#6f9fcf',hair:'#5a3825',disc:'#cfe3f5',discD:'#6f9fcf',phone:false},
+  {id:'tomas',type:'person',x:360,y:440,small:true,label:'Tomás, 5 años',icon:'user',shirt:'#f0b43c',hair:'#8a5a3b',hairStyle:'short',disc:'#fde7b8',discD:'#f0b43c',phone:false},
+  {id:'tablet',type:'standee',x:400,y:200,glyph:'phone',color:'#fde3d8',label:'Tablet'},
+  {id:'brain',type:'brain',x:650,y:300,color:'#f8d7d0',front:'#c8dcf2',label:'Cerebro de Tomás',icon:'cog'},
+  {id:'therm',type:'tank',x:890,y:500,rx:34,h:120,level:.25,liquid:'#f08a78',label:'Intensidad',icon:'chart'}],
+ arrows:[
+  {id:'a1',from:'tablet',to:'tomas',pad:[50,80]},
+  {id:'a2',d:'M410,392 Q480,330 540,268'},
+  {id:'a3',d:'M745,262 Q840,300 880,372'},
+  {id:'a4',from:'mama',to:'tomas',pad:[55,55]},
+  {id:'a5',d:'M150,240 C220,90 470,80 560,150',dashed:true}],
+ overlays:[
+  {id:'bNo',type:'bubble',x:230,y:300,w:210,text:'¡No! ¡Quiero seguir!',hot:true,steps:[0,1]},
+  {id:'tAlarm',type:'tag',x:845,y:175,text:'ALARMA',color:'#e5533d',steps:[1,2,3]},
+  {id:'lAlarm',type:'raw',steps:[1,2,3],svg:'<path d="M672 240 L760 196 L806 182" fill="none" stroke="#1c1d21" stroke-width="1.4"/><circle cx="672" cy="240" r="3" fill="#1c1d21"/>'},
+  {id:'cBody',type:'card',x:40,y:470,w:230,title:'EN EL CUERPO DE TOMÁS',rows:[['corazón','más rápido'],['músculos','tensos'],['escuchar','casi imposible','#e5533d']],steps:[1]},
+  {id:'tFreno',type:'tag',x:545,y:120,text:'FRENO',color:'#4a7fb0',steps:[2,3,5,7]},
+  {id:'cFreno',type:'card',x:40,y:470,w:250,title:'A LOS 5 AÑOS',rows:[['el freno','en construcción'],['en plena alarma','fuera de línea','#e5533d'],['explicarle ahora','no llega']],steps:[2]},
+  {id:'cCo',type:'card',x:40,y:470,w:250,title:'PRESTAR CALMA',rows:[['tu cuerpo','a su altura'],['tu voz','baja y lenta'],['tu presencia','cerca, sin forzar']],steps:[3]},
+  {id:'bName',type:'bubble',x:40,y:505,w:430,text:'“Estás muy bravo porque querías seguir jugando”',steps:[4]},
+  {id:'bYes',type:'bubble',x:230,y:300,w:110,text:'...sí',steps:[5]},
+  {id:'cRep',type:'card',x:40,y:470,w:250,title:'DESPUÉS, CON CALMA',rows:[['qué pasó','en pocas palabras'],['el límite','se mantiene','#4a7fb0'],['la próxima vez','un plan juntos']],steps:[6]},
+  {id:'cPra',type:'card',x:40,y:470,w:250,title:'CON PRÁCTICA',rows:[['nombrar emociones','todos los días'],['el freno','se fortalece','#4a7fb0'],['las pataletas','más cortas']],steps:[7]}],
+ steps:[
+  {t:'Se apaga la tablet',s:'El detonante',k:'situación',b:['Son las 7 de la noche y es hora de apagar la tablet. Tomás, de 5 años, grita, la tira al sofá y se lanza al piso.','Desde afuera parece capricho. Desde adentro está pasando algo muy distinto.'],on:['tablet','tomas','a1'],packets:[['a1','sig',0]],levels:{therm:.3},faces:{tomas:'bravo',mama:'feliz'}},
+  {t:'Se enciende la alarma',s:'Alarma',k:'cerebro',b:['Para el cerebro de Tomás, perder lo que quiere se siente como una amenaza. La <b>amígdala</b>, su sistema de alarma, se enciende en milisegundos.','El cuerpo se prepara para pelear: el corazón se acelera, los músculos se tensan y escuchar se vuelve casi imposible.'],on:['tomas','brain','therm','a2','a3'],packets:[['a2','alarm',0],['a2','alarm',.4],['a3','alarm',.8]],busy:['brain'],levels:{therm:.9},faces:{tomas:'bravo',mama:'feliz'},focus:['tomas','brain','a2']},
+  {t:'El freno se desconecta',s:'Sin freno',k:'cerebro',b:['La parte del cerebro que razona y frena los impulsos, la <b>corteza prefrontal</b>, todavía está en construcción a los 5 años.','Cuando la alarma suena fuerte, ese freno queda prácticamente <b>fuera de línea</b>. Por eso explicarle en este momento no funciona: no hay quién escuche la explicación.'],on:['brain','therm'],busy:['brain'],fade:['brain-pfc'],levels:{therm:.9},faces:{tomas:'bravo',mama:'feliz'}},
+  {t:'El adulto presta su calma',s:'Calma',k:'acompañar',b:['Un niño no se puede calmar solo todavía: necesita <b>prestar</b> la calma de un adulto. A esto se le llama corregulación.','Mamá se agacha a su altura, baja la voz y se queda cerca. No discute ni negocia: primero, la calma.'],on:['mama','tomas','a4','therm'],packets:[['a4','calm',0],['a4','calm',.5],['a4','calm',1]],busy:['brain'],fade:['brain-pfc'],levels:{therm:.75},faces:{tomas:'triste',mama:'tranquilo'}},
+  {t:'Nombrar la emoción',s:'Nombrar',k:'acompañar',b:['Cuando la intensidad baja un poco, mamá le pone nombre a lo que siente: <b>“Estás muy bravo porque querías seguir jugando”</b>.','Nombrar la emoción ayuda a que la parte del cerebro que piensa se vuelva a conectar con la que siente.'],on:['mama','brain','a5','therm'],packets:[['a5','word',0]],levels:{therm:.55},faces:{tomas:'triste',mama:'tranquilo'},focus:['mama','bName']},
+  {t:'El freno vuelve',s:'Vuelve',k:'cerebro',b:['La alarma se apaga poco a poco y el freno vuelve a estar en línea. Tomás respira, se acerca, a veces pide un abrazo.','Ahora sí hay alguien que puede escuchar.'],on:['tomas','brain','therm','a3'],packets:[['a3','calm',0],['a3','calm',.5]],levels:{therm:.3},faces:{tomas:'tranquilo',mama:'feliz'}},
+  {t:'Hablar y reparar',s:'Reparar',k:'acompañar',b:['Con calma, hablan en pocas palabras de lo que pasó y hacen un plan para la próxima vez: <b>avisar 5 minutos antes</b> de apagar.','El límite <b>se mantiene</b>: la tablet sigue apagada. Acompañar la emoción no es ceder.'],on:['mama','tomas','a4'],packets:[['a4','word',0],['a4','word',.6]],levels:{therm:.2},faces:{tomas:'feliz',mama:'tranquilo'}},
+  {t:'Cada vez, un freno más fuerte',s:'Práctica',k:'resultado',b:['Cada vez que un adulto acompaña así, el cerebro de Tomás practica el camino de vuelta a la calma.','Con el tiempo, el freno se fortalece y las pataletas se vuelven más cortas. Nombrar emociones todos los días, jugando, es el mejor entrenamiento.'],on:['mama','tomas','brain','a5'],packets:[['a5','calm',0]],levels:{therm:.2},faces:{tomas:'feliz',mama:'feliz'},focus:['mama','tomas']}],
+ learn:[['Por qué en plena pataleta no sirve explicar',2],['Qué es corregular y cómo hacerlo',3],['Por qué nombrar la emoción ayuda',4],['Cómo mantener el límite sin pelear',6]]
+};
+/* ======================= FIN DE LA LECCIÓN ======================= */
+</script>
+<script>
+{
+/* ======================= MOTOR (no hace falta tocarlo) ======================= */
+const L=LESSON,S=L.steps,N=S.length;let step=0,paused=false;const SERIO=L.tone!=='ilustrado';if(SERIO)document.documentElement.classList.add('serio');const ACC=L.accent||'#e8643c';if(L.accent)document.documentElement.style.setProperty('--coral',ACC);
+const $=id=>document.getElementById(id);const NS='http://www.w3.org/2000/svg';const INK='#1f2328';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// ---- marco ----
+$('brand').innerHTML=`${esc(L.brand[0])} <mark>${esc(L.brand[1])}</mark>`;$('note').textContent=L.note||'';if(!L.note)$('note').remove();
+document.title=L.title;$('crumb').textContent=L.crumb;$('title').textContent=L.title;$('lede').textContent=L.lede;
+$('chips').innerHTML=L.chips.map(([t,c])=>`<span class="chip" style="background:${c}">${esc(t)}</span>`).join('');
+$('nmods').textContent=L.course.length+' módulos';
+$('course').innerHTML=L.course.map(m=>m.active?`<div class="mod"><i style="background:${m.color}"></i>${esc(m.name)}<small id="prog">0/${N}</small></div><ul class="subs" id="subs">${S.map((s,i)=>`<li><button data-i="${i}"><b>${i+1}</b>${esc(s.t)}</button></li>`).join('')}</ul>`:`<div class="mod off"><i style="background:${m.color}"></i>${esc(m.name)}<small>pronto</small></div>`).join('');
+$('stats').insertAdjacentHTML('afterbegin',L.stats.map((s,i)=>`<div class="stat" id="s${i}"><small>${esc(s.label)}</small><b id="v${i}">0</b></div>`).join(''));
+$('steps').innerHTML=S.map((s,i)=>`<button class="st" data-i="${i}"><b>${i+1}</b>${esc(s.s)}</button>`).join('');
+$('learn').innerHTML=L.learn.map(([t])=>`<li><i></i>${esc(t)}</li>`).join('');
+// ---- iconos ----
+const IC={user:'<circle cx="7" cy="4" r="3.5" fill="none" stroke="#1f2328" stroke-width="2"/><path d="M1 15c0-4 3-6 6-6s6 2 6 6" fill="none" stroke="#1f2328" stroke-width="2"/>',
+ db:'<ellipse cx="7" cy="3" rx="6" ry="2.5" fill="none" stroke="#1f2328" stroke-width="2"/><path d="M1 3v9c0 1.5 3 2.5 6 2.5s6-1 6-2.5V3M1 7.5c0 1.5 3 2.5 6 2.5s6-1 6-2.5" fill="none" stroke="#1f2328" stroke-width="2"/>',
+ cog:'<circle cx="7" cy="7" r="3" fill="none" stroke="#1f2328" stroke-width="2"/><path d="M7 0v3M7 11v3M0 7h3M11 7h3M2 2l2 2M10 10l2 2M12 2l-2 2M4 10l-2 2" stroke="#1f2328" stroke-width="2"/>',
+ route:'<circle cx="2.5" cy="7" r="2.5" fill="#1f2328"/><path d="M5 7h3M8 7l5-5M8 7h5M8 7l5 5" stroke="#1f2328" stroke-width="2" fill="none"/>',
+ star:'<path d="M7 0l2 4.6 5 .5-3.8 3.3 1.1 4.9L7 10.8 2.7 13.3l1.1-4.9L0 5.1l5-.5z" fill="#f0b43c" stroke="#1f2328" stroke-width="1.4" stroke-linejoin="round"/>',
+ group:'<circle cx="4" cy="4" r="2.6" fill="none" stroke="#1f2328" stroke-width="1.8"/><circle cx="10.5" cy="4" r="2.6" fill="none" stroke="#1f2328" stroke-width="1.8"/><path d="M0 13c0-3 2-4.5 4-4.5s4 1.5 4 4.5M7 13c0-3 1.6-4.5 3.5-4.5S14 10 14 13" fill="none" stroke="#1f2328" stroke-width="1.8"/>',
+ cart:'<path d="M0 1h2.5l2 8h8l1.5-6H4" fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="round"/><circle cx="5.5" cy="12.5" r="1.5" fill="#1f2328"/><circle cx="11.5" cy="12.5" r="1.5" fill="#1f2328"/>',
+ gift:'<rect x="1" y="5" width="12" height="9" fill="none" stroke="#1f2328" stroke-width="2"/><path d="M0 5h14M7 5v9M7 5c-2-4-6-3-4 0M7 5c2-4 6-3 4 0" fill="none" stroke="#1f2328" stroke-width="1.8"/>',
+ chart:'<path d="M1 13h12M3 10V7M7 10V3M11 10V5" stroke="#1f2328" stroke-width="2.2" fill="none"/>',
+ shield:'<path d="M7 0l6 2.5v4C13 10 10 13 7 14 4 13 1 10 1 6.5v-4z" fill="none" stroke="#1f2328" stroke-width="2"/>',
+ store:'<path d="M1 5l1.5-4h9L13 5v8H1zM1 5h12M5 13V9h4v4" fill="none" stroke="#1f2328" stroke-width="1.8" stroke-linejoin="round"/>',
+ card:'<rect x="0" y="2" width="14" height="10" rx="2" fill="none" stroke="#1f2328" stroke-width="2"/><path d="M0 5.5h14" stroke="#1f2328" stroke-width="2"/>',
+ heart:'<path d="M7 13C2 9 0 6.5 0 4a3.5 3.5 0 0 1 7-1 3.5 3.5 0 0 1 7 1c0 2.5-2 5-7 9z" fill="#e8643c" stroke="#1f2328" stroke-width="1.6"/>',
+ drop:'<path d="M7 0C10 4 13 7 13 9.5a6 6 0 0 1-12 0C1 7 4 4 7 0z" fill="#f0b43c" stroke="#1f2328" stroke-width="1.6"/>',
+ watch:'<rect x="2" y="2" width="10" height="10" rx="3" fill="none" stroke="#1f2328" stroke-width="2"/><path d="M5 0h4M5 14h4" stroke="#1f2328" stroke-width="2"/>'};
+const GLYPH={phone:'<rect x="6" y="0" width="24" height="40" rx="4" fill="#1f2328"/><rect x="9" y="5" width="18" height="28" fill="#eef6ff"/><rect x="11" y="8" width="14" height="6" rx="2" fill="#e8643c"/><circle cx="27" cy="2" r="5" fill="#e8643c" stroke="#1f2328" stroke-width="1.5"/>',
+ mail:'<rect x="0" y="8" width="36" height="25" rx="2" fill="#fff" stroke="#1f2328" stroke-width="2.2"/><path d="M0 9l18 13 18-13" fill="none" stroke="#1f2328" stroke-width="2.2"/>',
+ chat:'<ellipse cx="18" cy="17" rx="17" ry="14" fill="#fff" stroke="#1f2328" stroke-width="2.2"/><path d="M6 26l-4 10 11-5" fill="#fff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/><circle cx="11" cy="17" r="2.4" fill="#1f2328"/><circle cx="18" cy="17" r="2.4" fill="#1f2328"/><circle cx="25" cy="17" r="2.4" fill="#1f2328"/>',
+ sms:'<rect x="1" y="4" width="34" height="24" rx="6" fill="#fff" stroke="#1f2328" stroke-width="2.2"/><path d="M8 28v8l8-8" fill="#fff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/><path d="M8 13h20M8 19h13" stroke="#1f2328" stroke-width="2.2"/>',
+ star:'<path d="M18 2l5 10.5 11.5 1.2-8.6 7.7 2.5 11.3L18 27l-10.4 5.7 2.5-11.3-8.6-7.7L13 12.5z" fill="#f0b43c" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>',
+ gift:'<rect x="3" y="14" width="30" height="22" fill="#e8643c" stroke="#1f2328" stroke-width="2.2"/><rect x="1" y="9" width="34" height="7" fill="#f6a58a" stroke="#1f2328" stroke-width="2.2"/><path d="M18 9v27" stroke="#1f2328" stroke-width="2.2"/><path d="M18 9c-5-9-14-6-9 0M18 9c5-9 14-6 9 0" fill="none" stroke="#1f2328" stroke-width="2.2"/>',
+ coin:'<circle cx="18" cy="18" r="15" fill="#f0b43c" stroke="#1f2328" stroke-width="2.2"/><circle cx="18" cy="18" r="10" fill="none" stroke="#1f2328" stroke-width="1.6"/><text x="18" y="23" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2328">$</text>',
+ cart:'<path d="M1 4h6l4 18h18l4-13H9" fill="#fff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/><circle cx="13" cy="30" r="3.5" fill="#1f2328"/><circle cx="27" cy="30" r="3.5" fill="#1f2328"/>',
+ shield:'<path d="M18 1l15 6v10c0 9-7 16-15 19C10 33 3 26 3 17V7z" fill="#cfe3bf" stroke="#1f2328" stroke-width="2.2"/><path d="M11 18l5 5 9-10" fill="none" stroke="#1f2328" stroke-width="2.6"/>',
+ chart:'<rect x="1" y="1" width="34" height="34" rx="4" fill="#fff" stroke="#1f2328" stroke-width="2.2"/><path d="M8 27V19M15 27V11M22 27V15M29 27V7" stroke="#2f9e8f" stroke-width="4"/>',
+ megaphone:'<path d="M3 14h7l16-9v26l-16-9H3z" fill="#fff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/><path d="M8 22l3 10h5l-2-10" fill="#fff" stroke="#1f2328" stroke-width="2.2"/>',
+ gauge:'<path d="M3 28a15 15 0 0 1 30 0z" fill="#fff" stroke="#1f2328" stroke-width="2.2"/><path d="M6 27a12 12 0 0 1 8-10" fill="none" stroke="#8fbf76" stroke-width="4"/><path d="M15 16a12 12 0 0 1 8 0" fill="none" stroke="#f0b43c" stroke-width="4"/><path d="M24 17a12 12 0 0 1 6 10" fill="none" stroke="#e8643c" stroke-width="4"/><path d="M18 28l-7-8" stroke="#1f2328" stroke-width="2.6" stroke-linecap="round"/><circle cx="18" cy="28" r="3" fill="#1f2328"/>',
+ watch:'<rect x="11" y="0" width="14" height="8" rx="2" fill="#1f2328"/><rect x="11" y="30" width="14" height="8" rx="2" fill="#1f2328"/><rect x="4" y="5" width="28" height="28" rx="8" fill="#1f2328"/><rect x="8" y="9" width="20" height="20" rx="5" fill="#cfe3bf"/><path d="M11 22l4-5 3 3 4-6 3 4" fill="none" stroke="#1f2328" stroke-width="1.8"/>',
+ heart:'<path d="M18 33C6 24 1 18 1 11a8.5 8.5 0 0 1 17-2 8.5 8.5 0 0 1 17 2c0 7-5 13-17 22z" fill="#e8643c" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>'};
+const PK={sig:'<rect x="-11" y="-8" width="22" height="16" rx="2.5" fill="#fff" stroke="#1f2328" stroke-width="2"/><path d="M-7 -3h14M-7 2h9" stroke="#1f2328" stroke-width="1.6"/>',
+ score:'<rect x="-14" y="-9" width="28" height="18" rx="9" fill="#f0b43c" stroke="#1f2328" stroke-width="2"/>',
+ seg:'<rect x="-15" y="-9" width="30" height="18" rx="9" fill="#e8643c" stroke="#1f2328" stroke-width="2"/>',
+ msg:'<rect x="-13" y="-9" width="26" height="18" rx="2" fill="#fff" stroke="#1f2328" stroke-width="2"/><path d="M-13 -8l13 9 13-9" fill="none" stroke="#1f2328" stroke-width="2"/>',
+ bag:'<path d="M-11 -5h22l-2.5 14h-17z" fill="#e8643c" stroke="#1f2328" stroke-width="2"/><path d="M-5 -5a5 5 0 0 1 10 0" fill="none" stroke="#1f2328" stroke-width="2"/>',
+ coin:'<circle r="10" fill="#f0b43c" stroke="#1f2328" stroke-width="2"/><text y="4.5" text-anchor="middle" font-size="12" font-weight="800">$</text>',
+ star:'<path d="M0 -11l3.2 6.8 7.4.8-5.5 5 1.6 7.3L0 5.2l-6.7 3.7 1.6-7.3-5.5-5 7.4-.8z" fill="#f0b43c" stroke="#1f2328" stroke-width="1.8" stroke-linejoin="round"/>',
+ user:'<circle cy="-6" r="5" fill="#f2c9a5" stroke="#1f2328" stroke-width="1.8"/><rect x="-7" y="-1" width="14" height="11" rx="5" fill="#2f9e8f" stroke="#1f2328" stroke-width="1.8"/>',
+ o2:'<circle r="10" fill="#e8643c" stroke="#1f2328" stroke-width="2"/><text y="4" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff">O₂</text>',
+ fat:'<path d="M0 -11C5 -4 9 0 9 4a9 9 0 0 1-18 0c0-4 4-8 9-15z" fill="#f0b43c" stroke="#1f2328" stroke-width="2"/>',
+ glu:'<rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fff" stroke="#e8643c" stroke-width="3"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="none" stroke="#1f2328" stroke-width="1.2"/>',
+ lac:'<circle r="8" fill="#b9a6ee" stroke="#1f2328" stroke-width="2"/><text y="3.5" text-anchor="middle" font-size="9" font-weight="800">L</text>',
+ calm:'<circle r="10" fill="#cfe3f5" stroke="#1f2328" stroke-width="2"/><path d="M-6 0q3 -4 6 0t6 0" fill="none" stroke="#1f2328" stroke-width="1.8"/>',
+ word:'<rect x="-13" y="-10" width="26" height="17" rx="5" fill="#fff" stroke="#1f2328" stroke-width="2"/><path d="M-6 7l-2 6 7-6" fill="#fff" stroke="#1f2328" stroke-width="2" stroke-linejoin="round"/><path d="M-7 -2h14" stroke="#1f2328" stroke-width="1.6"/>',
+ alarm:'<path d="M0 -11L11 9H-11z" fill="#e5533d" stroke="#1f2328" stroke-width="2" stroke-linejoin="round"/><path d="M0 -3v6" stroke="#fff" stroke-width="2.2"/><circle cy="6" r="1.2" fill="#fff"/>'};
+$('legend').innerHTML=(L.legend||[]).map(([k,t])=>`<span><svg width="30" height="24" viewBox="-15 -12 30 24">${(PK[k]||'').split('#e8643c').join(ACC)}</svg>${esc(t)}</span>`).join('');
+// ---- dibujo isométrico ----
+const P=(cx,cy,a,b,z)=>[cx+(a-b)*0.866,cy+(a+b)*0.5-z];
+const pts=a=>a.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ');
+const tile=(cx,cy,w,d)=>`<polygon class="tile" points="${pts([P(cx,cy,-w/2,-d/2,0),P(cx,cy,w/2,-d/2,0),P(cx,cy,w/2,d/2,0),P(cx,cy,-w/2,d/2,0)])}"/>`;
+function box(cx,cy,w,d,h,top,left,right){const t=[P(cx,cy,-w/2,-d/2,h),P(cx,cy,w/2,-d/2,h),P(cx,cy,w/2,d/2,h),P(cx,cy,-w/2,d/2,h)];
+  const r=[P(cx,cy,w/2,-d/2,0),P(cx,cy,w/2,d/2,0),P(cx,cy,w/2,d/2,h),P(cx,cy,w/2,-d/2,h)],l=[P(cx,cy,-w/2,d/2,0),P(cx,cy,w/2,d/2,0),P(cx,cy,w/2,d/2,h),P(cx,cy,-w/2,d/2,h)];
+  return `<g stroke="${INK}" stroke-width="2" stroke-linejoin="round"><polygon points="${pts(l)}" fill="${left}"/><polygon points="${pts(r)}" fill="${right}"/><polygon points="${pts(t)}" fill="${top}"/></g>`;}
+const shadow=(x,y,rx,ry)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#1f2328" opacity=".12"/>`;
+function pill(x,y,txt,icon){if(SERIO){const t=txt.toUpperCase(),w=t.length*7.6+(icon?30:18);return `<g class="pill"><rect x="${x-w/2}" y="${y-12}" width="${w}" height="24" rx="4" fill="#fff" stroke="#1c1d21" stroke-width="1.2"/>${icon?`<g transform="translate(${x-w/2+9},${y-6}) scale(.85)">${IC[icon]||''}</g>`:''}<text x="${x-w/2+(icon?26:9)}" y="${y+4}" font-size="11.5" font-weight="600" letter-spacing=".06em" fill="#1c1d21" class="mono">${esc(t)}</text></g>`;}const w=txt.length*8.6+(icon?34:22);return `<g class="pill"><rect x="${x-w/2}" y="${y-15}" width="${w}" height="30" rx="15" fill="#fffdf9" stroke="${INK}" stroke-width="2"/>${icon?`<g transform="translate(${x-w/2+12},${y-7})">${IC[icon]||''}</g>`:''}<text x="${x-w/2+(icon?30:11)}" y="${y+5}" font-size="14.5" font-weight="700" fill="${INK}">${esc(txt)}</text></g>`;}
+function gearD(cx,cy,r,n){let d='';for(let i=0;i<n*2;i++){const a=i/(n*2)*Math.PI*2,a2=(i+1)/(n*2)*Math.PI*2,R=i%2?r*0.78:r;d+=`${i?'L':'M'}${(cx+Math.cos(a)*R).toFixed(1)},${(cy+Math.sin(a)*R).toFixed(1)} L${(cx+Math.cos(a2)*R).toFixed(1)},${(cy+Math.sin(a2)*R).toFixed(1)} `;}return d+'Z';}
+function person(x,y,o,small){if(o.small)return `<g transform="translate(${x} ${y}) scale(.72) translate(${-x} ${-y})">${person(x,y,{...o,small:false})}</g>`;if(SERIO){const c=o.shirt||'#e8643c';return `<ellipse cx="${x}" cy="${y}" rx="26" ry="10" fill="#fff" stroke="#1c1d21" stroke-width="1.2"/><path d="M${x-20} ${y-4} v-22 a20 20 0 0 1 40 0 v22 z" fill="${c}" stroke="#1c1d21" stroke-width="1.4"/><circle cx="${x}" cy="${y-58}" r="13" fill="${c}" stroke="#1c1d21" stroke-width="1.4"/>`;}const sh=o.shirt||'#2f9e8f',hr=o.hair||'#6b3f2a',sk=o.skin||'#f2c9a5',pl=o.pants||'#33415c',dc=o.disc||'#4fbfae';
+  let s=`<ellipse cx="${x}" cy="${y+4}" rx="25" ry="10" fill="${o.discD||'#2f9e8f'}" stroke="${INK}" stroke-width="2"/><ellipse cx="${x}" cy="${y}" rx="25" ry="10" fill="${dc}" stroke="${INK}" stroke-width="2"/>
+  <rect x="${x-9}" y="${y-30}" width="7.5" height="29" rx="3" fill="${pl}" stroke="${INK}" stroke-width="2"/><rect x="${x+1.5}" y="${y-30}" width="7.5" height="29" rx="3" fill="${pl}" stroke="${INK}" stroke-width="2"/>
+  <rect x="${x-14}" y="${y-64}" width="28" height="38" rx="10" fill="${sh}" stroke="${INK}" stroke-width="2"/>`;
+  for(const [sx,q] of[[-13,'q-7 12 -1 22'],[13,'q8 6 2 16']])s+=`<path d="M${x+sx} ${y-56} ${q}" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/><path d="M${x+sx} ${y-56} ${q}" fill="none" stroke="${sh}" stroke-width="3.5" stroke-linecap="round"/>`;
+  if(o.phone!==false)s+=`<rect x="${x+8}" y="${y-47}" width="10" height="16" rx="2" fill="#1f2328"/><rect x="${x+9.8}" y="${y-45}" width="6.4" height="11" fill="#9fd3ff"/>`;
+  s+=`<circle cx="${x}" cy="${y-80}" r="15" fill="${sk}" stroke="${INK}" stroke-width="2"/>`;
+  if(o.hairStyle==='short')s+=`<path d="M${x-15} ${y-82} q2 -16 15 -15 q14 -1 15 15 q-6 -7 -15 -7 q-9 0 -15 7z" fill="${hr}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>`;
+  else s+=`<path d="M${x-16} ${y-78} q0 -20 16 -19 q16 -1 16 19 q-4 -9 -12 -11 q-8 6 -20 11z" fill="${hr}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/><path d="M${x-16} ${y-80} q-3 14 3 20" fill="none" stroke="${hr}" stroke-width="5" stroke-linecap="round"/>`;
+  const eyes=`<circle cx="${x-5}" cy="${y-78}" r="1.8" fill="${INK}"/><circle cx="${x+5}" cy="${y-78}" r="1.8" fill="${INK}"/>`;
+  s+=`<g class="face" data-p="${o.id}" data-f="feliz">${eyes}<path d="M${x-4} ${y-71} q4 3 8 0" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/></g>`;
+  s+=`<g class="face" data-p="${o.id}" data-f="bravo" style="display:none">${eyes}<path d="M${x-9} ${y-85} l6 3 M${x+9} ${y-85} l-6 3" stroke="${INK}" stroke-width="2" stroke-linecap="round"/><path d="M${x-4} ${y-69} q4 -4 8 0" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/><circle cx="${x-9}" cy="${y-73}" r="2.6" fill="#f08a78" opacity=".7"/><circle cx="${x+9}" cy="${y-73}" r="2.6" fill="#f08a78" opacity=".7"/></g>`;
+  s+=`<g class="face" data-p="${o.id}" data-f="triste" style="display:none">${eyes}<path d="M${x-4} ${y-69} q4 -3 8 0" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/><path d="M${x+6} ${y-75} q2 4 0 6 q-2 -2 0 -6z" fill="#7fc4f0" stroke="${INK}" stroke-width="1"/></g>`;
+  s+=`<g class="face" data-p="${o.id}" data-f="tranquilo" style="display:none"><path d="M${x-7} ${y-78} q2 -2 4 0 M${x+3} ${y-78} q2 -2 4 0" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/><path d="M${x-4} ${y-71} q4 3 8 0" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/><circle cx="${x-9}" cy="${y-73}" r="2.4" fill="#f6b3a6" opacity=".6"/><circle cx="${x+9}" cy="${y-73}" r="2.4" fill="#f6b3a6" opacity=".6"/></g>`;return s;}
+function mito(x,y,o){return `<g class="mito"><ellipse cx="${x}" cy="${y}" rx="15" ry="8.5" fill="#f0b43c" stroke="#1f2328" stroke-width="1.8"/><path d="M${x-10} ${y}q3 -5 6 0t6 0t6 0" fill="none" stroke="#1f2328" stroke-width="1.4"/></g>`;}
+function mini(x,y,c){if(SERIO)return `<circle cx="${x}" cy="${y-6}" r="6.5" fill="${c}" stroke="#1c1d21" stroke-width="1.1"/>`;return `<circle cx="${x}" cy="${y-17}" r="5.5" fill="#f2c9a5" stroke="${INK}" stroke-width="1.6"/><rect x="${x-6.5}" y="${y-11}" width="13" height="13" rx="5" fill="${c}" stroke="${INK}" stroke-width="1.6"/>`;}
+const gears=[];
+const DRAW={
+ person:n=>({t:tile(n.x,n.y+6,86,86)+shadow(n.x,n.y+8,26,9),b:person(n.x,n.y,n),ly:n.y+40,ay:n.y-50}),
+ db:n=>{const rx=48,ry=22,h=78,x=n.x,y=n.y;let s=`<path d="M${x-rx} ${y-h} V${y} a${rx} ${ry} 0 0 0 ${rx*2} 0 V${y-h}" fill="${n.color||'#dfe7f0'}" stroke="${INK}" stroke-width="2"/>`;
+  for(const k of[1,2])s+=`<path d="M${x-rx} ${y-h+k*26} a${rx} ${ry} 0 0 0 ${rx*2} 0" fill="none" stroke="${INK}" stroke-width="2"/>`;
+  s+=`<ellipse cx="${x}" cy="${y-h}" rx="${rx}" ry="${ry}" fill="#f4f7fb" stroke="${INK}" stroke-width="2"/>`;for(const k of[0,1,2])s+=`<circle cx="${x+30}" cy="${y-h+40+k*26}" r="3.2" fill="#8fbf76" stroke="${INK}" stroke-width="1.2"/>`;
+  return{t:tile(x,y+10,120,120)+shadow(x,y+12,54,18),b:s,ly:y+52,ay:y-45};},
+ server:n=>{const x=n.x,y=n.y;let s=box(x,y,96,74,62,n.top||'#3c4556',n.left||'#2b3240',n.right||'#232937');
+  for(let k=0;k<3;k++){const a=P(x,y,-40,37,14+k*16),b=P(x,y,40,37,14+k*16);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#55607a" stroke-width="5" stroke-linecap="round"/><circle cx="${a[0]+8}" cy="${a[1]+4}" r="2.6" fill="#8fe37a" class="led led-${n.id}"/>`;}
+  const g=P(x,y,0,0,62);if(n.gears!==false){const A=[g[0]-14,g[1]-34],B=[g[0]+20,g[1]-18];gears.push({id:n.id,a:A,b:B});
+   s+=`<path id="${n.id}-g1" d="${gearD(A[0],A[1],22,10)}" fill="#f0b43c" stroke="${INK}" stroke-width="2"/><circle cx="${A[0]}" cy="${A[1]}" r="6" fill="#fffdf9" stroke="${INK}" stroke-width="2"/><path id="${n.id}-g2" d="${gearD(B[0],B[1],15,8)}" fill="#e8643c" stroke="${INK}" stroke-width="2"/><circle cx="${B[0]}" cy="${B[1]}" r="4.5" fill="#fffdf9" stroke="${INK}" stroke-width="2"/>`;}
+  return{t:tile(x,y+6,130,110)+shadow(x,y+10,70,22),b:s,ly:y+62,ay:y-30};},
+ hub:n=>{const x=n.x,y=n.y,rx=n.rx||62;let s=`<g stroke="${INK}" stroke-width="2"><path d="M${x-rx} ${y-6} v14 a${rx} 30 0 0 0 ${rx*2} 0 v-14" fill="${n.side||'#e7dccb'}"/><ellipse cx="${x}" cy="${y-6}" rx="${rx}" ry="30" fill="${n.color||'#f6efe3'}"/></g><text x="${x}" y="${y-1}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${INK}">${esc(n.text||'')}</text>`;
+  return{t:tile(x,y+6,120,120)+shadow(x,y+10,rx,20),b:s,ly:y+48,ay:y-6};},
+ standee:n=>{const x=n.x,y=n.y;const s=`<rect x="${x-32}" y="${y-74}" width="64" height="74" rx="10" fill="${n.color||'#fff'}" stroke="${INK}" stroke-width="2"/><rect x="${x-32}" y="${y-8}" width="64" height="8" rx="3" fill="#1f2328" opacity=".18"/><g transform="translate(${x-18},${y-58})">${GLYPH[n.glyph]||''}</g>`;
+  return{t:tile(x,y+6,84,84)+shadow(x,y+8,34,11),b:s,ly:y+30,ay:y-37};},
+ building:n=>{const x=n.x,y=n.y,w=n.w||110,d=n.d||80,h=n.h||70;let s=box(x,y,w,d,h,n.top||'#efe6d6',n.left||'#e2d6c1',n.right||'#d3c5ad');
+  for(let k=-2;k<=2;k++){const a=P(x,y,k*w/6,d/2,8),b=P(x,y,k*w/6,d/2,h-10);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${INK}" stroke-width="5" opacity=".75"/>`;}
+  const r=[P(x,y,-w/2-6,-d/2-6,h),P(x,y,w/2+6,-d/2-6,h),P(x,y,w/2+6,d/2+6,h),P(x,y,-w/2-6,d/2+6,h)];const top=P(x,y,0,0,h+34);
+  s+=`<g stroke="${INK}" stroke-width="2" stroke-linejoin="round"><polygon points="${pts([r[3],r[2],top])}" fill="${n.roof||'#e7dccb'}"/><polygon points="${pts([r[2],r[1],top])}" fill="${n.roofD||'#d6c8b0'}"/></g>`;
+  return{t:tile(x,y+6,w+40,d+40)+shadow(x,y+10,w*0.7,22),b:s,ly:y+62,ay:y-h/2};},
+ box:n=>{const x=n.x,y=n.y,w=n.w||90,d=n.d||70,h=n.h||50;let s=box(x,y,w,d,h,n.top||'#f6efe3',n.left||'#e7dccb',n.right||'#d9ccb6');
+  if(n.glyph){const t=P(x,y,0,0,h);s+=`<g transform="translate(${t[0]-18},${t[1]-46})">${GLYPH[n.glyph]}</g>`;}
+  return{t:tile(x,y+6,w+30,d+30)+shadow(x,y+10,w*0.7,20),b:s,ly:y+50,ay:y-h/2};},
+ heart:n=>{const x=n.x,y=n.y,s=n.size||1;const b=`<g class="beat" data-cx="${x}" data-cy="${y-48*s}"><path d="M${x} ${y-8}C${x-44*s} ${y-36*s} ${x-58*s} ${y-58*s} ${x-58*s} ${y-78*s}a${29*s} ${29*s} 0 0 1 ${58*s} -${10*s}a${29*s} ${29*s} 0 0 1 ${58*s} ${10*s}c0 ${20*s} -${14*s} ${42*s} -${58*s} ${70*s}z" fill="${n.color||'#e8643c'}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><path d="M${x-30*s} ${y-80*s}q8 -16 22 -10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/><path d="M${x-36*s} ${y-48*s}h18l7 -14 9 26 7 -12h24" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></g>`;
+  return{t:tile(x,y+6,100,100)+shadow(x,y+8,40,12),b,ly:y+42,ay:y-50};},
+ fiber:n=>{const x=n.x,y=n.y,w=n.w||220,h=n.h||74;const l=x-w/2,r=x+w/2,top=y-h-18;let s=`<g stroke="${INK}" stroke-width="2"><path d="M${l} ${top} H${r} a${h*0.32} ${h/2} 0 0 1 0 ${h} H${l} a${h*0.32} ${h/2} 0 0 1 0 -${h}z" fill="${n.color||'#f6c3b5'}"/><ellipse cx="${r}" cy="${top+h/2}" rx="${h*0.32}" ry="${h/2}" fill="${n.cap||'#f9d8ce'}"/></g>`;
+  for(let k=1;k<10;k++)s+=`<line x1="${l+k*w/10}" y1="${top+4}" x2="${l+k*w/10}" y2="${top+h-4}" stroke="#d98f7c" stroke-width="2"/>`;
+  (n.mito||[]).forEach(([dx,dy])=>s+=mito(x+dx,top+h/2+dy));return{t:tile(x,y+6,w*0.75,w*0.75*0.55)+shadow(x,y+6,w*0.45,14),b:s,ly:y+30,ay:top+h/2};},
+ tank:n=>{const x=n.x,y=n.y,rx=n.rx||42,ry=rx*0.42,h=n.h||96,lv=n.level??0.7,c=n.liquid||'#f0b43c';const fy=y-h*lv;n._tank={y,h};
+  const body=`M${x-rx} ${y-h} V${y} a${rx} ${ry} 0 0 0 ${rx*2} 0 V${y-h}`;
+  let s=`<clipPath id="${n.id}-clip"><path d="${body} a${rx} ${ry} 0 0 0 -${rx*2} 0z"/></clipPath><path d="${body}" fill="#f4f7fb" stroke="${INK}" stroke-width="2"/>
+  <g clip-path="url(#${n.id}-clip)"><rect id="${n.id}-liq" class="liq" x="${x-rx-2}" y="${fy}" width="${rx*2+4}" height="${h+ry+4}" fill="${c}" opacity=".9" style="y:${fy}px"/></g>
+  <ellipse id="${n.id}-surf" class="liq" cx="${x}" cy="${fy}" rx="${rx}" ry="${ry}" fill="${c}" stroke="${INK}" stroke-width="1.5" style="cy:${fy}px"/>
+  <path d="${body}" fill="none" stroke="${INK}" stroke-width="2"/><ellipse cx="${x}" cy="${y-h}" rx="${rx}" ry="${ry}" fill="#fffdf9" fill-opacity=".55" stroke="${INK}" stroke-width="2"/>`;
+  if(n.text)s+=`<text x="${x}" y="${y-h*0.45}" text-anchor="middle" font-size="12.5" font-weight="800" fill="${INK}">${esc(n.text)}</text>`;
+  return{t:tile(x,y+8,rx*2.4,rx*2.4)+shadow(x,y+8,rx*1.15,ry*1.2),b:s,ly:y+ry+30,ay:y-h/2};},
+ brain:n=>{const x=n.x,y=n.y;const O=`stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"`;
+  let s=`<path d="M${x+38} ${y-30} h16 v28 h-16z" fill="${n.stem||'#e9dcd3'}" ${O}/>`;
+  s+=`<path d="M${x-92} ${y-70} C${x-98} ${y-132} ${x-36} ${y-166} ${x+12} ${y-160} C${x+70} ${y-166} ${x+110} ${y-126} ${x+102} ${y-82} C${x+114} ${y-52} ${x+90} ${y-26} ${x+62} ${y-30} C${x+44} ${y-12} ${x+12} ${y-14} ${x-4} ${y-28} C${x-44} ${y-16} ${x-92} ${y-30} ${x-92} ${y-70}Z" fill="${n.color||'#f3dcd2'}" ${O}/>`;
+  s+=`<path id="${n.id}-pfc" class="fadeable" d="M${x-92} ${y-70} C${x-98} ${y-132} ${x-52} ${y-162} ${x-22} ${y-160} C${x-40} ${y-122} ${x-44} ${y-74} ${x-32} ${y-24} C${x-60} ${y-20} ${x-92} ${y-34} ${x-92} ${y-70}Z" fill="${n.front||'#bcd3ea'}" ${O}/>`;
+  for(const d of[`M${x-6} ${y-140} q16 22 2 44 q-12 18 6 40`,`M${x+36} ${y-148} q-8 26 10 42 q16 14 4 34`,`M${x+76} ${y-120} q-22 8 -16 30`,`M${x-62} ${y-128} q14 10 8 30`,`M${x-74} ${y-90} q18 4 22 22`])s+=`<path d="${d}" fill="none" stroke="${INK}" stroke-width="1.6" opacity=".55"/>`;
+  s+=`<g class="beat only-busy" data-cx="${x+14}" data-cy="${y-58}"><ellipse id="${n.id}-amy" cx="${x+14}" cy="${y-58}" rx="15" ry="10" fill="${n.alarm||'#e5533d'}" stroke="${INK}" stroke-width="2"/></g>`;
+  return{t:tile(x,y+8,150,110)+shadow(x,y+6,80,16),b:s,ly:y+30,ay:y-85};},
+ pool:n=>{const x=n.x,y=n.y,rx=n.rx||120,ry=n.ry||52;let s=`<ellipse cx="${x}" cy="${y+6}" rx="${rx}" ry="${ry}" fill="${n.side||'#9fd0c6'}" stroke="${INK}" stroke-width="2"/><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${n.color||'#d6efe9'}" stroke="${INK}" stroke-width="2"/>`;
+  (n.people||[]).forEach(([dx,dy,c])=>s+=mini(x+dx,y+dy,c));if(n.text)s+=`<text x="${x}" y="${y-ry-12}" text-anchor="middle" font-size="13" font-weight="800" fill="${INK}">${esc(n.text)}</text>`;
+  return{t:'',b:s,ly:y+ry+28,ay:y};}
+};
+// ---- escena ----
+const [VW,VH]=L.view||[1000,645];const svg=$('scene');svg.setAttribute('viewBox',`0 0 ${VW} ${VH}`);svg.setAttribute('aria-label',L.title);
+const nodeById={};
+function arrowD(a){if(a.d)return a.d;const A=nodeById[a.from],B=nodeById[a.to];const p1=[A.x,A.ay],p2=[B.x,B.ay];const dx=p2[0]-p1[0],dy=p2[1]-p1[1],len=Math.hypot(dx,dy),ux=dx/len,uy=dy/len;
+  const [pa,pb]=a.pad||[60,60];const s=[p1[0]+ux*pa,p1[1]+uy*pa],e=[p2[0]-ux*pb,p2[1]-uy*pb];
+  if(!a.bend)return `M${s[0].toFixed(1)},${s[1].toFixed(1)} L${e[0].toFixed(1)},${e[1].toFixed(1)}`;const mx=(s[0]+e[0])/2-uy*a.bend,my=(s[1]+e[1])/2+ux*a.bend;return `M${s[0].toFixed(1)},${s[1].toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${e[0].toFixed(1)},${e[1].toFixed(1)}`;}
+function overlay(o){const op=`class="ov" id="${o.id}" opacity="0"`;
+  if(SERIO){if(o.type==='card'){let s=`<g ${op}><rect x="${o.x}" y="${o.y}" width="${o.w}" height="${30+o.rows.length*22}" rx="6" fill="#fff" stroke="#1c1d21" stroke-width="1.2"/><text x="${o.x+12}" y="${o.y+20}" font-size="10.5" font-weight="600" fill="#6b6f76" letter-spacing=".08em" class="mono">${esc(o.title)}</text>`;
+    o.rows.forEach(([k,v,c],i)=>{s+=`<text x="${o.x+12}" y="${o.y+42+i*22}" font-size="12.5" fill="#3a3d43">${esc(k)}</text><text x="${o.x+o.w-12}" y="${o.y+42+i*22}" font-size="12.5" font-weight="700" text-anchor="end" fill="${c||'#1c1d21'}" class="mono">${esc(v)}</text>`;});return s+'</g>';}
+   if(o.type==='bubble')return `<g ${op}><rect x="${o.x}" y="${o.y}" width="${o.w}" height="30" rx="4" fill="#fff" stroke="#1c1d21" stroke-width="1.2"/><rect x="${o.x}" y="${o.y}" width="4" height="30" fill="${o.hot?'#e8643c':'#1c1d21'}"/><text x="${o.x+14}" y="${o.y+20}" font-size="12.5" font-weight="500" fill="#1c1d21">${esc(o.text)}</text></g>`;
+   if(o.type==='tag'){const w=o.w||o.text.length*8+22;const light=/^#f/i.test(o.color);return `<g ${op}><rect x="${o.x-w/2}" y="${o.y-12}" width="${w}" height="24" rx="4" fill="${o.color}" stroke="${light?'#cfcac0':'#1c1d21'}" stroke-width="1.2"/><text x="${o.x}" y="${o.y+4}" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing=".04em" fill="${o.dark||light?'#1c1d21':'#fff'}" class="mono">${esc(o.text)}</text></g>`;}}
+  if(o.type==='card'){let s=`<g ${op}><rect x="${o.x}" y="${o.y}" width="${o.w}" height="${30+o.rows.length*22}" rx="8" fill="#fffdf9" stroke="${INK}" stroke-width="2"/><text x="${o.x+12}" y="${o.y+20}" font-size="11" font-weight="800" fill="#6b645b" letter-spacing=".05em">${esc(o.title)}</text>`;
+    o.rows.forEach(([k,v,c],i)=>{s+=`<text x="${o.x+12}" y="${o.y+42+i*22}" font-size="12.5" fill="${INK}">${esc(k)}</text><text x="${o.x+o.w-12}" y="${o.y+42+i*22}" font-size="12.5" font-weight="800" text-anchor="end" fill="${c||INK}">${esc(v)}</text>`;});return s+'</g>';}
+  if(o.type==='bubble'){const f=o.hot?'#fde3d8':'#fffdf9';return `<g ${op}><rect x="${o.x}" y="${o.y}" width="${o.w}" height="32" rx="16" fill="${f}" stroke="${INK}" stroke-width="2"/><path d="M${o.x+22} ${o.y+31} l-6 12 l14 -12" fill="${f}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/><rect x="${o.x+18}" y="${o.y+28}" width="14" height="5" fill="${f}"/><text x="${o.x+16}" y="${o.y+21}" font-size="13" font-weight="700">${esc(o.text)}</text></g>`;}
+  if(o.type==='tag'){const w=o.w||o.text.length*9+26;return `<g ${op}><rect x="${o.x-w/2}" y="${o.y-15}" width="${w}" height="30" rx="15" fill="${o.color}" stroke="${INK}" stroke-width="2"/><text x="${o.x}" y="${o.y+5}" text-anchor="middle" font-size="13" font-weight="800" fill="${o.dark?INK:'#fff'}">${esc(o.text)}</text></g>`;}
+  if(o.type==='raw')return `<g ${op}>${o.svg}</g>`;
+  return '';}
+let html=`<defs><pattern id="iso" width="34.64" height="20" patternUnits="userSpaceOnUse"><path d="M0 0 L34.64 20 M34.64 0 L0 20" stroke="#efe5d7" stroke-width="1"/></pattern>
+<marker id="hd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${INK}"/></marker>
+<style>${SERIO?`.tile{fill:rgba(28,29,33,.025);stroke:#d8d3c9;stroke-width:1.2}.node.hi .tile{fill:rgba(232,100,60,.06);stroke:#e8643c;stroke-width:1.6}.node.dim{opacity:.28}text{font-family:Inter,sans-serif}text.mono{font-family:"JetBrains Mono",monospace}.arr{stroke-width:1.8!important}.arr.hi{stroke-width:2.4!important}`:`.tile{fill:rgba(207,227,191,.45);stroke:#a9cf93;stroke-width:2.5}.node.hi .tile{fill:rgba(190,222,168,.8);stroke:#6fae55}.node.dim{opacity:.38}`}.node{transition:opacity .45s}
+.arr{fill:none;stroke:${INK};stroke-width:2.6;transition:opacity .45s}.arr.dim{opacity:.16}.arr.hi{stroke-width:3.2}.arr.dash{stroke-dasharray:8 7}.ov{transition:opacity .45s}.liq{transition:y .7s ease,cy .7s ease}.fadeable{transition:opacity .45s}${SERIO?'text{font-family:Inter,sans-serif}text.mono{font-family:"JetBrains Mono",monospace}':'text{font-family:"JetBrains Mono",monospace}'}</style></defs>
+<rect width="${VW}" height="${VH}" fill="url(#iso)"/>`;
+const drawn=L.nodes.map(n=>{const d=DRAW[n.type](n);n.ay=n.ay??d.ay;nodeById[n.id]=n;return [n,d];});
+html+=L.arrows.map(a=>`<path id="${a.id}" class="arr${a.dashed?' dash':''}" d="${arrowD(a)}" marker-end="url(#hd)"/>`).join('');
+html+=drawn.map(([n,d])=>`<g id="${n.id}" class="node">${d.t}<g class="body">${d.b}</g>${n.label?pill(n.x,n.ly??d.ly,n.label,n.icon):''}</g>`).join('');
+html+=(L.overlays||[]).map(overlay).join('');
+html+=`<g id="pkts"></g>${L.note?`<text x="16" y="${VH-11}" font-size="11" fill="#b5a994">${esc(L.mark||'ejemplo ilustrativo')}</text>`:''}`;
+if(L.accent)html=html.split('#e8643c').join(ACC);svg.innerHTML=html;if(SERIO){svg.querySelectorAll('[stroke-width="2"],[stroke-width="2.2"]').forEach(e=>e.setAttribute("stroke-width","1.4"));svg.querySelectorAll('[stroke="#1f2328"]').forEach(e=>e.setAttribute("stroke","#1c1d21"));}
+// ---- paquetes ----
+let flights=[],tLocal=0,lastT=0;
+function launch(){$('pkts').innerHTML='';flights=(S[step].packets||[]).map(([p,k,d])=>{const g=document.createElementNS(NS,'g');g.innerHTML=(PK[k]||PK.sig).split('#e8643c').join(ACC);g.setAttribute('opacity','0');$('pkts').appendChild(g);const path=$(p);return{g,path,len:path.getTotalLength(),d};});tLocal=0;}
+// ---- estado por paso ----
+function show(){const s=S[step],on=s.on||[];
+  document.querySelectorAll('.node').forEach(n=>{const a=on.includes(n.id);n.classList.toggle('dim',!a);n.classList.toggle('hi',a);});
+  L.arrows.forEach(a=>{const x=on.includes(a.id);$(a.id).classList.toggle('dim',!x);$(a.id).classList.toggle('hi',x);});
+  const mob=window.matchMedia('(max-width:700px)').matches;
+  (L.overlays||[]).forEach(o=>$(o.id).setAttribute('opacity',o.steps.includes(step)&&!(mob&&o.type==='card')?1:0));
+  $('mcards').innerHTML=(L.overlays||[]).filter(o=>o.type==='card'&&o.steps.includes(step)).map(o=>`<div class="mcard"><h4>${esc(o.title)}</h4>${o.rows.map(([k,v,c])=>`<div><span>${esc(k)}</span><b style="color:${c&&c!=='#1c1d21'?c:'inherit'}">${esc(v)}</b></div>`).join('')}</div>`).join('');
+  L.nodes.filter(n=>n._tank).forEach(n=>{const lv=(s.levels&&s.levels[n.id]!=null)?s.levels[n.id]:(n.level??0.7);const fy=n._tank.y-n._tank.h*lv;$(n.id+'-liq').style.y=fy+'px';$(n.id+'-surf').style.cy=fy+'px';});
+  document.querySelectorAll('.face').forEach(f=>{const n=nodeById[f.dataset.p];const m=(s.faces&&s.faces[f.dataset.p])||(n&&n.face)||'feliz';f.style.display=f.dataset.f===m?'':'none';});
+  document.querySelectorAll('.fadeable').forEach(el=>el.style.opacity=(s.fade||[]).includes(el.id)?0.22:1);
+  L.stats.forEach((st,i)=>{$('v'+i).textContent=st.vals[step];$('s'+i).classList.toggle('hot',step>0&&st.vals[step]!==st.vals[step-1]);});
+  $('pn').textContent=`PASO ${step+1} / ${N}`;$('pkind').textContent=s.k;$('pt').textContent=s.t;$('pb').innerHTML=s.b.map(x=>`<p>${x}</p>`).join('');
+  $('mN').textContent=`PASO ${step+1} / ${N}`;$('mT').textContent=s.t;$('mDots').innerHTML=S.map((_,i)=>`<i class="${i===step?'on':''}"></i>`).join('');$('mPrev').disabled=step===0;$('sPrev').disabled=step===0;$('sDots').innerHTML=S.map((_,i)=>`<i class="${i===step?'on':''}"></i>`).join('');
+  $('back').disabled=step===0;$('fwdT').textContent=step<N-1?'Sig.: '+S[step+1].t:'Volver a empezar';
+  document.querySelectorAll('.st').forEach((b,i)=>{b.setAttribute('aria-current',i===step);b.classList.toggle('done',i<step);});
+  document.querySelectorAll('#subs button').forEach((b,i)=>{b.setAttribute('aria-current',i===step);b.classList.toggle('done',i<step);});
+  if($('prog'))$('prog').textContent=`${step}/${N}`;
+  document.querySelectorAll('#learn li').forEach((li,i)=>{const ok=step>=L.learn[i][1];li.classList.toggle('ok',ok);li.querySelector('i').textContent=ok?'✓':'';});
+  launch();}
+function go(i){step=(i+N)%N;show();focusCam(true);if(window.matchMedia('(max-width:700px)').matches){const r=document.querySelector('.stage').getBoundingClientRect();if(r.top<0||r.top>innerHeight*0.5)document.querySelector('.stage').scrollIntoView({behavior:'smooth',block:'start'});}}
+function stageTop(){const st=document.querySelector('.stage');st.style.position='static';const t=st.getBoundingClientRect().top+scrollY;st.style.position='';return t;}
+// ---- móvil: cámara que enfoca lo activo y tarjeta del paso bajo el dibujo ----
+const MOB=matchMedia('(max-width:700px)');const stepBox=document.querySelector('.panel .box'),panel=document.querySelector('.panel'),center=document.querySelector('.center');
+function placePanel(){if(MOB.matches){if(stepBox.parentNode!==center)center.insertBefore(stepBox,$('legend'));}else if(stepBox.parentNode!==panel)panel.prepend(stepBox);}
+let vb=[0,0,VW,VH],vbT=[0,0,VW,VH];
+function focusCam(anim){if(!MOB.matches){document.querySelector('.sc').style.height='';vbT=[0,0,VW,VH];if(!anim)vb=[...vbT];return;}
+  const s=S[step],ids=s.focus?[...s.focus]:[...(s.on||[]),...(L.overlays||[]).filter(o=>o.steps.includes(step)&&o.type!=='card'&&o.type!=='raw').map(o=>o.id)];
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;ids.forEach(id=>{const el=$(id);if(!el)return;const b=el.getBBox();if(!b.width)return;x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height);});
+  if(x0>x1){x0=0;y0=0;x1=VW;y1=VH;}
+  const pad=22;x0-=pad;y0-=pad;x1+=pad;y1+=pad;const sc=document.querySelector('.sc'),cw=sc.clientWidth,bw=Math.max(x1-x0,380),bh=y1-y0;const H=Math.round(Math.min(Math.max(cw*bh/bw,220),innerHeight*0.42));sc.style.height=H+'px';const r=cw/H;
+  let w=Math.max(x1-x0,380),hh=y1-y0;if(w/hh<r)w=hh*r;else hh=w/r;const cx=(x0+x1)/2,cy=(y0+y1)/2;
+  vbT=[cx-w/2,cy-hh/2,w,hh];if(!anim)vb=[...vbT];}
+function camTick(){if(vb.some((v,i)=>Math.abs(v-vbT[i])>.3)){vb=vb.map((v,i)=>v+(vbT[i]-v)*0.14);svg.setAttribute('viewBox',vb.map(n=>n.toFixed(1)).join(' '));}
+  else if(svg.getAttribute('viewBox')!==vbT.join(' ')){vb=[...vbT];svg.setAttribute('viewBox',vbT.join(' '));}requestAnimationFrame(camTick);}
+MOB.addEventListener('change',()=>{placePanel();show();focusCam(false);});addEventListener('resize',()=>focusCam(false));
+placePanel();requestAnimationFrame(camTick);
+// ---- animación ----
+let ang=0;
+function loop(now){requestAnimationFrame(loop);const dt=Math.min((now-(lastT||now))/1000,0.05);lastT=now;if(paused)return;tLocal+=dt;
+  const busy=S[step].busy||[];ang+=dt*25;
+  gears.forEach(g=>{const b=busy.includes(g.id),a=ang*(b?5.5:1);$(g.id+'-g1').setAttribute('transform',`rotate(${a} ${g.a[0]} ${g.a[1]})`);$(g.id+'-g2').setAttribute('transform',`rotate(${-a*1.35} ${g.b[0]} ${g.b[1]})`);
+    document.querySelectorAll('.led-'+g.id).forEach((l,i)=>l.setAttribute('opacity',b?(Math.sin(now/90+i*2)>0?1:.3):1));});
+  document.querySelectorAll('.beat').forEach(el=>{const id=el.closest('.node').id,fast=busy.includes(id),ph=(now/1000)*(fast?2.6:1.2)%1,ob=el.classList.contains('only-busy'),k=(ob&&!fast)?1:1+(ph<.12?Math.sin(ph/.12*Math.PI)*(fast?.09:.05):0);el.setAttribute('transform',`translate(${el.dataset.cx} ${el.dataset.cy}) scale(${k}) translate(${-el.dataset.cx} ${-el.dataset.cy})`);});
+  for(const f of flights){const u=(tLocal-f.d)/1.5;if(u<0||u>1.15){f.g.setAttribute('opacity','0');continue;}const e=Math.min(u,1),k=e<.5?2*e*e:1-Math.pow(-2*e+2,2)/2;
+    const p=f.path.getPointAtLength(k*f.len);f.g.setAttribute('transform',`translate(${p.x},${p.y})`);f.g.setAttribute('opacity',u>1?Math.max(0,1-(u-1)*8):1);}
+  if(flights.length&&tLocal>Math.max(...flights.map(f=>f.d))+2.4)tLocal=0;}
+requestAnimationFrame(loop);
+// ---- controles ----
+$('fwd').onclick=()=>go(step+1);$('back').onclick=()=>go(step-1);
+$('steps').onclick=e=>{const b=e.target.closest('.st');if(b)go(+b.dataset.i);};
+$('course').onclick=e=>{const b=e.target.closest('#subs button');if(b)go(+b.dataset.i);};
+$('replay').onclick=()=>{tLocal=0;};
+$('sPrev').onclick=()=>go(Math.max(step-1,0));$('sNext').onclick=()=>go(step<N-1?step+1:0);$('mPrev').onclick=()=>go(Math.max(step-1,0));$('mNext').onclick=()=>go(step<N-1?step+1:0);$('mRe').onclick=()=>{tLocal=0;};
+{let sx=null,sy=0;const sc=document.querySelector('.sc');sc.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
+ sc.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?Math.min(step+1,N-1):Math.max(step-1,0));},{passive:true});}
+function togglePause(){paused=!paused;$('pause').textContent=paused?'▶ Seguir':'❚❚ Pausa';}
+$('pause').onclick=togglePause;
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')go(Math.min(step+1,N-1));else if(e.key==='ArrowLeft')go(Math.max(step-1,0));else if(e.key==='r'||e.key==='R')tLocal=0;else if(e.key===' '){e.preventDefault();togglePause();}});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)paused=true;
+// ---- revisión automática: window.leccionQA() devuelve encimados y cosas fuera del lienzo por paso ----
+window.leccionQA=function(){const out=[],keep=step;const bb=el=>{const b=el.getBBox();return{x:b.x,y:b.y,w:b.width,h:b.height};};
+  const hit=(a,b,m=4)=>a.x+m<b.x+b.w&&b.x+m<a.x+a.w&&a.y+m<b.y+b.h&&b.y+m<a.y+a.h;
+  const bodies=L.nodes.map(n=>({n:n.id+' (dibujo)',r:bb(document.querySelector(`#${n.id} .body`))}));
+  const pills=L.nodes.filter(n=>n.label).map(n=>({n:n.id+' (etiqueta)',r:bb(document.querySelector(`#${n.id} .pill`)),own:n.id}));
+  for(let i=0;i<N;i++){step=i;show();const ovs=(L.overlays||[]).filter(o=>o.steps.includes(i)&&o.type!=='raw').map(o=>({n:o.id,r:bb($(o.id))}));
+    const all=[...bodies,...pills,...ovs];
+    for(let a=0;a<all.length;a++)for(let b=a+1;b<all.length;b++){const A=all[a],B=all[b];if(A.own&&B.n===A.own+' (dibujo)')continue;if(B.own&&A.n===B.own+' (dibujo)')continue;
+      if(A.n.endsWith('(dibujo)')&&B.n.endsWith('(dibujo)'))continue;if(hit(A.r,B.r))out.push(`paso ${i+1}: ${A.n} se encima con ${B.n}`);}
+    for(const o of all)if(o.r.x<0||o.r.y<0||o.r.x+o.r.w>VW||o.r.y+o.r.h>VH)out.push(`paso ${i+1}: ${o.n} se sale del lienzo`);}
+  step=keep;show();return [...new Set(out)];};
+show();focusCam(false);
+}
+</script>
+</body>
+</html>
